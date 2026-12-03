@@ -1,18 +1,21 @@
 # kanggesu-data
 
-國立臺灣工藝研究發展中心[《台語工藝詞庫》](https://kanggesu.ntcri.org.tw/NTCRI_TaigiWebSite)的 JSON 複本 (CC BY-NC)
+A JSON mirror of the National Taiwan Craft Research and Development Institute's [Taiwanese craft word bank (台語工藝詞庫)](https://kanggesu.ntcri.gov.tw/NTCRI_TaigiWebSite) (CC BY-NC), with each entry's recording.
 
-## 使用方式
+## Usage
 
 ```bash
-make scrape
+make scrape   # data/scrape-<date>.json
+make audio    # data/audio/<entriesBaseId>.mp3
 ```
 
-## 致謝
+`make audio` downloads every entry's `audioPath` from the newest scrape, byte for byte, into `data/audio/<entriesBaseId>.mp3`. A rerun fetches only files not there yet; links the site does not serve (404) are listed.
+
+## Acknowledgements
 
 Inspired by [kemdict/kemdict-data-pts-taigitv](https://github.com/kemdict/kemdict-data-pts-taigitv)
 
 ## License
 
 - Code License: MIT License — free to use, modify, and distribute.
-- Data License: CC BY-NC — non-commercial use only, with attribution.
+- Data License: CC BY-NC — non-commercial use only, with attribution. The recordings in `data/audio/` are the institute's, unchanged, under the same terms.
