@@ -17,5 +17,5 @@ Inspired by [kemdict/kemdict-data-pts-taigitv](https://github.com/kemdict/kemdic
 
 ## License
 
-- Code License: MIT License — free to use, modify, and distribute.
+- Code License: Apache License 2.0 — free to use, modify, and distribute.
 - Data License: CC BY-NC — non-commercial use only, with attribution. The recordings in `data/audio/` are the institute's, unchanged, under the same terms.
